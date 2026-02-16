@@ -7,9 +7,13 @@ const addRouter=require("./routes/register.routes")
 
 
 const app=express()
-const PORT=procces.env.PORT ||3000
+const PORT= process.env.PORT
 app.use(cors())
 app.use(express.json())
+
+app.get("/",(req,res)=>{
+    res.status(200).json({massage:"ishladi"})
+})
 
 app.use(todosRouter)
 app.use(addRouter)

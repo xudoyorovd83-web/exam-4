@@ -1,4 +1,4 @@
-const {Router}=require("exprees")
+const {Router} =require("express")
 const{
     getAllTodos,
     updateTodos,
@@ -15,7 +15,7 @@ const todosRouter=Router()
 
 todosRouter.get("/get_all_todos",authorization,getAllTodos)
 todosRouter.post("/add_todos",authorization,addTodos)
-todosRouter.put("/update_todos/id:",authorization,updateTodos)
+todosRouter.put("/update_todos/:id",authorization,updateTodos)
 todosRouter.delete("/delete_todos/:id",authorization,deleteTodos)
 todosRouter.patch("/add",authorization,add)
 module.exports=todosRouter

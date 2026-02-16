@@ -1,5 +1,5 @@
 const { v4 } = require("uuid")
-const { read_file, write_file } = require("../api/file-sytem")
+const { read_file, write_file } = require("../api/file-system")
 
 const getAllTodos = async (req, res) => {
     try {
