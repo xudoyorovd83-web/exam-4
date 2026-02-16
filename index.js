@@ -1,6 +1,7 @@
 const express=require("express")
 require("dotenv").config()
 const cors=require("cors")
+
 const todosRouter=require("./routes/todo.routes")
 const addRouter=require("./routes/register.routes")
 
@@ -11,10 +12,10 @@ app.use(cors())
 app.use(express.json())
 
 app.use(todosRouter)
-app.use(todosRouter)
+app.use(addRouter)
 
 
 app.listen(PORT,()=>{
-    console.log("server is running",PORT);
+    console.log("server is running", PORT);
     
 })
